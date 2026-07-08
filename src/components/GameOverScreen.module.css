@@ -1,0 +1,71 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(2px);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 2.5rem 3rem;
+  background: rgba(10, 0, 21, 0.92);
+  border: 2px solid #7c3aed;
+  border-radius: 8px;
+  box-shadow: 0 0 40px rgba(124, 58, 237, 0.4);
+  text-align: center;
+  font-family: 'Courier New', monospace;
+}
+
+.title {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  color: #e2d9f3;
+  text-shadow: 0 0 16px #7c3aed;
+  margin: 0;
+  letter-spacing: 0.05em;
+}
+
+.scores {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.score,
+.highScore {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  color: #a78bca;
+  margin: 0;
+}
+
+.score span,
+.highScore span {
+  color: #e2d9f3;
+  font-weight: bold;
+}
+
+.restartButton {
+  margin-top: 0.5rem;
+  padding: 0.75rem 2.5rem;
+  font-size: clamp(1rem, 3vw, 1.2rem);
+  font-family: 'Courier New', monospace;
+  color: #e2d9f3;
+  background: transparent;
+  border: 2px solid #7c3aed;
+  border-radius: 4px;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.restartButton:hover,
+.restartButton:focus-visible {
+  background: rgba(124, 58, 237, 0.25);
+  box-shadow: 0 0 16px #7c3aed;
+  outline: none;
+}

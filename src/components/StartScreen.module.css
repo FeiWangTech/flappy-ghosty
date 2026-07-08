@@ -1,0 +1,76 @@
+.container {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #0a0015 0%, #1a0035 100%);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+  padding: 2rem;
+}
+
+.ghosty {
+  width: 80px;
+  height: auto;
+  animation: float 2s ease-in-out infinite;
+  filter: drop-shadow(0 0 16px #7c3aed);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.title {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-family: 'Courier New', monospace;
+  color: #e2d9f3;
+  text-shadow: 0 0 20px #7c3aed, 0 0 40px #7c3aed;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+  color: #a78bca;
+  font-family: 'Courier New', monospace;
+  margin: 0;
+}
+
+.startButton {
+  margin-top: 1rem;
+  padding: 0.85rem 2rem;
+  font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+  font-family: 'Courier New', monospace;
+  color: #e2d9f3;
+  background: transparent;
+  border: 2px solid #7c3aed;
+  border-radius: 4px;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.startButton:hover,
+.startButton:focus-visible {
+  background: rgba(124, 58, 237, 0.2);
+  box-shadow: 0 0 16px #7c3aed;
+  outline: none;
+}
+
+.startButton kbd {
+  display: inline-block;
+  padding: 0.1em 0.4em;
+  background: rgba(124, 58, 237, 0.3);
+  border: 1px solid #7c3aed;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 0.9em;
+}
